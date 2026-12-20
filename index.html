@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Семён Катаев - QA-портфолио</title>
+<meta name="description" content="Портфолио тестировщика: чек-листы, тест-кейсы, баг-репорты, автотесты на Python и коллекция Postman">
+<style>
+  :root {
+    --text: #1d1f21;
+    --muted: #5f6368;
+    --line: #e3e5e8;
+    --bg-soft: #f6f7f8;
+    --accent: #1a5fb4;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font: 16px/1.6 -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    color: var(--text);
+    background: #fff;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 48px 20px 64px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  header { border-bottom: 1px solid var(--line); padding-bottom: 28px; margin-bottom: 36px; }
+  h1 { font-size: 30px; margin: 0 0 4px; }
+  .role { color: var(--muted); margin: 0 0 16px; }
+  .links a { margin-right: 18px; }
+  h2 { font-size: 21px; margin: 44px 0 12px; }
+  p { margin: 0 0 12px; }
+  .muted { color: var(--muted); font-size: 14px; }
+  .stack span {
+    display: inline-block; padding: 2px 10px; margin: 0 6px 8px 0;
+    border: 1px solid var(--line); border-radius: 4px; font-size: 14px; background: var(--bg-soft);
+  }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-weight: 600; color: var(--muted); font-size: 13px; }
+  td.num { white-space: nowrap; color: var(--muted); }
+  .sev { font-size: 13px; white-space: nowrap; }
+  .sev.major { color: #b3261e; }
+  .sev.minor { color: #8a6d00; }
+  figure { margin: 18px 0 0; }
+  figure img { width: 100%; border: 1px solid var(--line); border-radius: 4px; }
+  figcaption { font-size: 13px; color: var(--muted); margin-top: 6px; }
+  pre {
+    background: var(--bg-soft); border: 1px solid var(--line); border-radius: 4px;
+    padding: 12px 14px; overflow-x: auto; font-size: 13.5px; line-height: 1.5;
+  }
+  code { font-family: Consolas, "SF Mono", Menlo, monospace; }
+  ul { padding-left: 20px; margin: 0 0 12px; }
+  li { margin-bottom: 4px; }
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); }
+  @media (max-width: 600px) {
+    .wrap { padding-top: 28px; }
+    h1 { font-size: 25px; }
+    th, td { padding: 8px 6px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Семён Катаев</h1>
+  <p class="role">QA-инженер, ручное тестирование веб-приложений и API</p>
+  <div class="links">
+    <a href="https://github.com/soulja124/soulja124.github.io">Репозиторий на GitHub</a>
+  </div>
+</header>
+
+<section>
+  <p>Учебный проект: тестирование интернет-магазина
+  <a href="https://practicesoftwaretesting.com">Toolshop</a> - открытого стенда для тестировщиков с UI, REST API и отдельной версией с ошибками</p>
+  <p>Всё лежит в репозитории: чек-листы и тест-кейсы в Markdown, баг-репорты со скриншотами, код автотестов и коллекция Postman</p>
+  <div class="stack">
+    <span>Chrome DevTools</span><span>Postman</span><span>Swagger</span><span>Python</span><span>pytest</span>
+    <span>Playwright</span><span>requests</span><span>Allure</span><span>Newman</span><span>GitHub Actions</span>
+  </div>
+</section>
+
+<section>
+  <h2>Чек-листы</h2>
+  <p>140 проверок в шести чек-листах. У каждой проверки указаны ожидаемый результат и приоритет</p>
+  <table>
+    <tr><th>Чек-лист</th><th>Проверок</th></tr>
+    <tr><td><a href="https://github.com/soulja124/soulja124.github.io/blob/main/checklists/auth.md">Регистрация, вход, восстановление пароля</a></td><td class="num">25</td></tr>
+    <tr><td><a href="https://github.com/soulja124/soulja124.github.io/blob/main/checklists/catalog.md">Каталог: поиск, фильтры, сортировка</a></td><td class="num">30</td></tr>
+    <tr><td><a href="https://github.com/soulja124/soulja124.github.io/blob/main/checklists/cart-checkout.md">Корзина и оформление заказа</a></td><td class="num">23</td></tr>
+    <tr><td><a href="https://github.com/soulja124/soulja124.github.io/blob/main/checklists/contact-form.md">Форма обратной связи</a></td><td class="num">15</td></tr>
+    <tr><td><a href="https://github.com/soulja124/soulja124.github.io/blob/main/checklists/api.md">REST API</a></td><td class="num">29</td></tr>
+    <tr><td><a href="https://github.com/soulja124/soulja124.github.io/blob/main/checklists/devtools-ui.md">DevTools, вёрстка, кроссбраузерность</a></td><td class="num">18</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2>Тест-кейсы</h2>
+  <p>15 кейсов на UI и 10 на API: предусловия, шаги, ожидаемый результат, приоритет. Где уместно, указана техника тест-дизайна - граничные значения, классы эквивалентности</p>
+  <ul>
+    <li><a href="https://github.com/soulja124/soulja124.github.io/blob/main/test-cases/ui.md">UI - вход, поиск, сортировка, фильтры, корзина, оформление заказа, форма Contact, мобильная вёрстка</a></li>
+    <li><a href="https://github.com/soulja124/soulja124.github.io/blob/main/test-cases/api.md">API - товары, поиск, авторизация, профиль, корзина</a></li>
+  </ul>
+</section>
+
+<section>
+  <h2>Баг-репорты</h2>
+  <p>Найдены на версии стенда с ошибками, ожидаемое поведение сверено с рабочей версией. В каждом репорте - данные из DevTools: запросы и статусы из Network, сообщения Console, разметка из Elements, содержимое Session Storage - и вывод, на чьей стороне дефект</p>
+  <table>
+    <tr><th>ID</th><th>Дефект</th><th>Серьёзность</th></tr>
+    <tr><td class="num">BR-01</td><td><a href="https://github.com/soulja124/soulja124.github.io/blob/main/bug-reports/BR-01-sort-name-a-z.md">Сортировка "Name (A - Z)" выводит товары от Z к A</a></td><td class="sev major">Major</td></tr>
+    <tr><td class="num">BR-02</td><td><a href="https://github.com/soulja124/soulja124.github.io/blob/main/bug-reports/BR-02-cart-line-total.md">В корзине сумма по строке всегда $00.00</a></td><td class="sev major">Major</td></tr>
+    <tr><td class="num">BR-03</td><td><a href="https://github.com/soulja124/soulja124.github.io/blob/main/bug-reports/BR-03-add-to-cart-error-toast.md">При успешном добавлении в корзину - сообщение об ошибке</a></td><td class="sev minor">Minor</td></tr>
+    <tr><td class="num">BR-04</td><td><a href="https://github.com/soulja124/soulja124.github.io/blob/main/bug-reports/BR-04-contact-email-validation.md">Форма Contact принимает email <code>test@</code></a></td><td class="sev major">Major</td></tr>
+    <tr><td class="num">BR-05</td><td><a href="https://github.com/soulja124/soulja124.github.io/blob/main/bug-reports/BR-05-broken-images.md">Битые картинки в шапке и у "Search" (404)</a></td><td class="sev minor">Minor</td></tr>
+    <tr><td class="num">BR-06</td><td><a href="https://github.com/soulja124/soulja124.github.io/blob/main/bug-reports/BR-06-home-link-contact.md">"Home" в меню ведёт на Contact</a></td><td class="sev major">Major</td></tr>
+  </table>
+  <p class="muted" style="margin-top:12px">Пример данных из Network к BR-01: интерфейс просит "A - Z", а в API уходит обратная сортировка</p>
+<pre><code>GET https://api-with-bugs.practicesoftwaretesting.com/products?sort=name,desc&amp;between=price,1&amp;page=0
+Status: 200
+
+&lt;option value="name,desc"&gt;Name (A - Z)&lt;/option&gt;
+&lt;option value="name,asc"&gt;Name (Z - A)&lt;/option&gt;</code></pre>
+  <figure>
+    <img src="bug-reports/img/br-02-line-total-crop.jpg" alt="Корзина: сумма по строке $00.00 при итоге $14.15" loading="lazy">
+    <figcaption>BR-02: сумма по строке $00.00, итог по корзине при этом верный</figcaption>
+  </figure>
+</section>
+
+<section>
+  <h2>Автотесты</h2>
+  <p>44 автотеста на Python + pytest: UI - Playwright по паттерну Page Object, API - requests. Отчёт в Allure. Полный прогон занимает около полутора минут. API-тесты и коллекция Postman запускаются в GitHub Actions, UI-тесты - локально: на серверах GitHub сайт закрыт проверкой Cloudflare</p>
+  <ul>
+    <li>UI: поиск, сортировка с проверкой параметра запроса, добавление в корзину и пересчёт сумм, вход, валидация формы Contact</li>
+    <li>Проверки "как в DevTools": на страницах нет запросов 4xx/5xx, нет ошибок JS, все картинки загружаются</li>
+    <li>API: список и карточка товара, 404, поиск, сортировка, токен и <code>/users/me</code>, корзина</li>
+  </ul>
+<pre><code>def test_add_product_to_cart(page, product):
+    # товар берётся из API - первый, который есть в наличии
+    product_page = ProductPage(page)
+    product_page.open(product["id"])
+
+    price = float(product_page.price.inner_text())
+    product_page.plus.click()
+    product_page.add_to_cart()
+
+    expect(product_page.toast).to_contain_text("Product added to shopping cart.")
+    expect(product_page.cart_badge).to_have_text("2")
+
+    cart = CartPage(page)
+    cart.open()
+    expect(cart.total).to_have_text(f"${price * 2:.2f}")</code></pre>
+  <p><a href="https://github.com/soulja124/soulja124.github.io/tree/main/autotests">Код автотестов</a></p>
+</section>
+
+<section>
+  <h2>Postman</h2>
+  <p>Коллекция из 14 запросов: товары, авторизация, корзина. Запросы связаны переменными (<code>productId</code>, <code>token</code>, <code>cartId</code>), в каждом - проверки во вкладке Tests. Запускается в Runner или через Newman</p>
+  <p><a href="https://github.com/soulja124/soulja124.github.io/tree/main/postman">Коллекция и окружение</a></p>
+</section>
+
+<footer class="muted">
+  Стенд: practicesoftwaretesting.com (Testsmith). Материалы подготовлены в учебных целях
+</footer>
+
+</div>
+</body>
+</html>
